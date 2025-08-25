@@ -1,0 +1,35 @@
+
+.box {
+    width: 400px;
+    height: 700px;
+    font-family: bold;
+    background-color:#1e1e1e;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 1rem;
+}
+
+   .wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(169, 151, 181);
+   }
+
+.buttun{
+    width: 100px;
+    height: 40px;
+    background-color: brown;
+    border-radius: 20px;
+}
+.con{
+    color: beige;
+}
